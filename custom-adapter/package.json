@@ -15,6 +15,6 @@
   },
   "dependencies": {
     "@workflow/world-local": "^4.0.1-beta.11",
-    "workflow": "^4.2.0"
+    "workflow": "^5.8.0"
   }
 }
